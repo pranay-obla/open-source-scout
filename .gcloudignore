@@ -1,0 +1,10 @@
+# Files `gcloud builds submit` does not upload to Cloud Build. .env must never leave this machine.
+.gcloudignore
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pdf
+*.zip
+.claude/

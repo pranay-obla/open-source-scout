@@ -1,0 +1,16 @@
+# Agent loop + MemorySaver checkpointer
+langgraph==1.2.12
+langchain-core==1.6.6
+# Chat model client for any OpenAI-compatible API (NVIDIA NIM)
+langchain-openai==1.6.7
+openai==3.24.0
+# MCP client: tools/list + tools/call, converted to LangChain tools
+langchain-mcp-adapters==0.3.2
+mcp==1.30.0
+# Validates tool-call arguments against each tool's JSON Schema before tools/call
+jsonschema==4.26.0
+# HTTP API (POST /chat) and the server that runs it
+fastapi==0.142.2
+uvicorn==0.54.0
+# Loads .env during local development
+python-dotenv==1.2.4

@@ -1,0 +1,50 @@
+{
+  "filesystem": {
+    "connection": {
+      "transport": "stdio",
+      "command": "mcp-server-filesystem",
+      "args": ["${WORKSPACE_DIR}"],
+      "cwd": "${WORKSPACE_DIR}"
+    },
+    "tools": [
+      "read_text_file",
+      "write_file",
+      "list_directory",
+      "create_directory",
+      "search_files",
+      "list_allowed_directories"
+    ]
+  },
+  "tavily": {
+    "connection": {
+      "transport": "http",
+      "url": "https://mcp.tavily.com/mcp/",
+      "headers": { "Authorization": "Bearer ${TAVILY_API_KEY}" },
+      "timeout": 30
+    },
+    "tools": [
+      "tavily_search", 
+      "tavily_extract"
+    ]
+  },
+  "github": {
+    "connection": {
+      "transport": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}",
+        "X-MCP-Readonly": "true"
+      },
+      "timeout": 30
+    },
+    "tools": [
+      "search_repositories",
+      "search_code",
+      "get_file_contents",
+      "list_commits",
+      "get_latest_release",
+      "search_issues",
+      "issue_read"
+    ]
+  }
+}

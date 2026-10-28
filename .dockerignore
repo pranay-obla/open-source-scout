@@ -1,0 +1,13 @@
+# Secrets never go into the image; Cloud Run receives them as environment variables.
+.env
+# Local-only files
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+tests/
+pytest.ini
+requirements-dev.txt
+*.pdf
+*.zip
+.claude/
