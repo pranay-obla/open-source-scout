@@ -22,6 +22,7 @@ The tools come from three [Model Context Protocol](https://modelcontextprotocol.
 - [Project structure](#project-structure)
 - [Security and limitations](#security-and-limitations)
 - [Credits](#credits)
+- [License](#license)
 
 ## What you can ask
 
@@ -330,3 +331,7 @@ deploy.sh             Cloud Build and Cloud Run deployment
 The MCP servers are separate open-source projects: [filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem), [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) and [github-mcp-server](https://github.com/github/github-mcp-server). The agent is built with [LangGraph](https://github.com/langchain-ai/langgraph), [langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters), the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) and [FastAPI](https://fastapi.tiangolo.com/). The chat page uses [marked](https://github.com/markedjs/marked) and [DOMPurify](https://github.com/cure53/DOMPurify).
 
 Code adapted from documentation carries an `# Adapted from` comment with a link to the source.
+
+## License
+
+[MIT](LICENSE)
